@@ -16,7 +16,7 @@ Exploratory data analysis (EDA) of customer churn using Python. The goal is to u
 - Checked for duplicate rows and customer IDs (none found)
 
 ## Tools
-Python, Pandas, NumPy, Matplotlib, Seaborn, Visual Studio Code
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook (in VS Code)
 
 ## Key Findings
 - **Churn rate:** 26.58% (1,869 of 7,032 customers).
