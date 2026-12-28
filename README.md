@@ -22,6 +22,10 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Visual Studio Code
 - **Churn rate:** 26.58% (1,869 of 7,032 customers).
 - **Tenure:** churned customers had a median tenure of about 17 months, compared with about 38 months for retained customers.
 - **Monthly charges:** the median was about 80 for churned customers and 61 for retained customers.
+## Charts
+![Churn distribution](Customer%20Churn%20Distribution%20Chart.png)
+![Tenure vs churn](Customer%20Tenure%20vs%20Churn%20Chart.png)
+![Monthly charges vs churn](Monthly%20Charges%20vs%20Churn%20Chart.png)
 
 ## Recommendations
 - Pay more attention to customers who recently joined.
